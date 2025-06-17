@@ -36,7 +36,7 @@ Ahora si, iniciamos el proyecto de Laravel con `php artisan serve`
 # Paso a paso para crear el proyecto
 Estos son los pasos de código dados para crear este proyecto desde cero (para tener una referencia de cada operacion)
 
-* [Paso 1: Crear Modelo y Migraciones](tutorial/paso1.md)
+* [Paso 1: Crear Modelo y Migraciones](https://github.com/3MJ-2025/Ejemplo-Laravel/wiki/Paso-1:-Crear-Modelo-y-migraciones)
 * [Paso 2: Crear controlador de Bebidas, y una vista para listar todas las bebidas](tutorial/paso2.md)
 * [Paso 3: Agregar alta de bebidas, en vista y controlador](tutorial/paso3.md)
 * [Paso 4: Agregar vista de detalles de bebida](tutorial/paso4.md)
