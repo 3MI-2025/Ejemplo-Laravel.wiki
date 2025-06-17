@@ -1,6 +1,3 @@
-# Paso 2
-## Crear controlador de Bebidas, y una vista para listar todas las bebidas
-
 En este paso vamos a:
 * Crear un controlador para manejar las peticiones de Bebidas, y la funcionalidad de listar las bebidas.
 * Crear una vista para listar todas las bebidas
