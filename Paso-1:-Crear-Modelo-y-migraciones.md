@@ -1,6 +1,3 @@
-# Paso 1
-## Crear Modelo y migraciones
-
 En este paso vamos a:
 * Crear una migración para crear la tabla de bebidas en la base de datos
 * Crear un modelo para trabajar con la tabla de bebidas en Laravel.
